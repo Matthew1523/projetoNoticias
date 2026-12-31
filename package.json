@@ -9,7 +9,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "jsdom": "^22.1.0",
+    "jsdom": "^31.3.0",
     "remixicon": "^3.5.0"
   }
 }
